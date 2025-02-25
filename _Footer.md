@@ -1,6 +1,5 @@
 SWE4305-OO Programming: 101101010 Dylan Ormerod
 
-boi ts is to tuff don't pmo
 
 ![image](https://github.com/user-attachments/assets/7baa33a0-2fb5-4488-8eda-73dc4bffdc15)
 

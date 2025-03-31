@@ -41,3 +41,8 @@ Testing:
 | Test Create Playlist (Valid Name) | Playlist name = My Playlist                           | Playlist created and added to the playlist list                | Test creating a valid playlist.                                             |
 
 
+Case Diagram:
+![image](https://github.com/user-attachments/assets/ef42ab6e-e077-483f-a241-fc151ada594f)
+
+Class Diagram:
+

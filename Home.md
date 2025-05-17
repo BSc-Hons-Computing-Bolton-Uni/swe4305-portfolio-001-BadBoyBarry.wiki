@@ -7,3 +7,4 @@
 # [Project B](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-BadBoyBarry/wiki/Project-B-Student-Performance)
 # [Project A UML Design & Tables](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-BadBoyBarry/wiki/Project-A-UML-Design-&-Tables)
 # [Project B UML Design & Tables](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-BadBoyBarry/wiki/Project-B-UML-Design-&-Tables)
+### [Research Task -  OOP](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-BadBoyBarry/wiki/Research-Task-OOP)

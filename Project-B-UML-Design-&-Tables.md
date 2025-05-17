@@ -25,3 +25,9 @@ TC08 | View module statistics | Module: COM4301 | Mean, Min, Max displayed | Sta
 TC09 | View grade profile | Module: COM4301 | Percentage of grades A-F | Profile percentages are correct
 TC10 | Select invalid module | Input: 99 (invalid choice) | Invalid selection. | No module selected
 
+UML Use case Diagram
+
+![image](https://github.com/user-attachments/assets/7b19046e-4d08-4ff3-b57b-d0f30075c381)
+
+UML Class Diagram
+![image](https://github.com/user-attachments/assets/2bfdbfbf-904a-47d1-9a64-d0ab44816f35)

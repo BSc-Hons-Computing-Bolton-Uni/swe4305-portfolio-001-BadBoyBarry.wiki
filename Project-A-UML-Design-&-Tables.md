@@ -46,3 +46,4 @@ Case Diagram:
 
 Class Diagram:
 
+![image](https://github.com/user-attachments/assets/83c113be-fde7-4e86-9653-dcd8cd2c08b3)

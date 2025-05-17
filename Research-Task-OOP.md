@@ -130,4 +130,4 @@ Booch, G. (2007) Object-Oriented Analysis and Design with Applications. 3rd edn.
 
 Gamma, E., Helm, R., Johnson, R. and Vlissides, J. (1995) Design Patterns: Elements of Reusable Object-Oriented Software. Boston, MA: Addison-Wesley.
 
-#[For the original document on google docs, CLICK HERE](https://docs.google.com/document/d/1Gw9aa-QYh8ZqVGstfXzEIbFxF0aBZh3dw7JLr1Fe0Bw/edit?usp=sharing)
+[For the original document on google docs, CLICK HERE](https://docs.google.com/document/d/1Gw9aa-QYh8ZqVGstfXzEIbFxF0aBZh3dw7JLr1Fe0Bw/edit?usp=sharing)

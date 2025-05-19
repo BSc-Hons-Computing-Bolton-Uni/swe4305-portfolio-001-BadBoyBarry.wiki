@@ -1,0 +1,16 @@
+# Self-Review - OOP
+
+
+Through the development of the Java Music Streaming App and the Student Grade Manager, I gained valuable experience with program logic, object-oriented programming (OOP), and data structures. These projects were the turning points that helped me understand how Java could be utilized to develop interactive real-world applications.
+
+There were certain things regarding the projects that I struggled with initially, especially how to declare the getters and setters and how to implement the logic for calculating the mean, minimum, and maximum student scores. These were concepts that I did not immediately grasp. It was difficult for me to grasp how to manage data flow between objects and how to encapsulate fields and retrieve them appropriately. It was not until some time later and a few tries that I finally figured out how to integrate these pieces in an effective and coherent way.
+
+Despite these early failures, however, I remained intent on learning and improving. Through doing the projects, my understanding of class design and interaction of methods increasingly came into clarity. I was able to understand how Java classes can be developed in a modular and maintainable way with the concepts of OOP such as inheritance, encapsulation, and polymorphism. The Student Grade Manager project proved to be especially useful for instilling these concepts into my head since it consisted of many classes that interacted with each other to store and process data.
+
+The most useful resource I consulted for building was ChatGPT. I employed the help of ChatGPT to debug some of the problems I was experiencing, particularly with regard to data retrieval and numerical computations. For instance, when I was obtaining erroneous values for my average, ChatGPT told me where I was going wrong in array index handling and provided guidance on how I could make the logic easier. It also showed me why I was making some mistakes and guided me through better ways of writing and testing my code. I did not rely on it alone, but rather utilized it as a learning tool to back up my own learning.
+
+The Music Streaming App was also a distinct set of challenges. It involved dealing with more complex relationships among users, playlists, and songs. Designing these systems in a scalable and user-friendly fashion let me apply real-world software design thinking. I also learned how to make my classes such that there could be space for additions in the future such as song recommendations or user statistics.
+
+Overall, these assignments really boosted my confidence in Java programming. I felt more comfortable with classes, arrays, and logical control structures. I also had a better understanding of how to approach a large programming task—from design and planning to testing and debugging. The combination of hands-on experience and learning assistance tools like ChatGPT was instrumental in my improvement. Overall, I feel much better equipped in the future to take on more advanced software development projects.
+
+## For the original google document [Click Here](https://docs.google.com/document/d/1K-Fx-zQ-qE20dS1c4hSy8efirTSI-94120mOpj4j59Q/edit?usp=sharing)

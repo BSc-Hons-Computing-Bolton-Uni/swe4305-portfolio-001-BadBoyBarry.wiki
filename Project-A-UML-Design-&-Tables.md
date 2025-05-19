@@ -40,6 +40,7 @@ Testing:
 | Test Play Song from Playlist (Not Found) | Playlist = My Playlist, Song = Nonexistent Song | Song not found in the playlist message                         | Test playing a song that is not in the playlist.                            |
 | Test Create Playlist (Valid Name) | Playlist name = My Playlist                           | Playlist created and added to the playlist list                | Test creating a valid playlist.                                             |
 
+These testing songs were automatically generated from chatgpt just to see if the code works.
 
 Case Diagram:
 ![image](https://github.com/user-attachments/assets/ef42ab6e-e077-483f-a241-fc151ada594f)

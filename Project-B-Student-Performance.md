@@ -8,3 +8,5 @@ The aim of this project is to design and implement a console-based Java-based ob
 6.Calculate the mean mark, minimum mark
 7.and maximum mark for each module
 8.Display a grade profile (the percentage of students obtaining each grade) per module
+
+## Project B Video [Click here](https://youtu.be/Ex0dHrjt2dE)
